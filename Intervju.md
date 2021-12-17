@@ -12,4 +12,5 @@
 12. Da li želite da se svi podaci koje unesete mogu vidjeti na profilu korisnika?
 13. Koje podatke želite da korisnik unosi pri registraciji profila (naznačite koja polja su obavezna)?
 14. Prilikom postavljanja nove ponude za posao/uslugu šta sve treba da bude navedeno od podataka u jednoj ponudi (npr. naziv posla/usluge, opis, lokacija, broj telefona...)?
-15. Da li imate još neke posebne zahtjeve koje bi aplikacija morala da realizuje?
+15. Kojeg formata treba da bude aplikacija (veličine mobitela ili da bude omogućeno fullscreen za desktop)?
+16. Da li imate još neke posebne zahtjeve koje bi aplikacija morala da realizuje?
