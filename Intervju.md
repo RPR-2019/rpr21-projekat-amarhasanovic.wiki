@@ -15,8 +15,8 @@
 15. Kojeg formata treba da bude aplikacija (veličine mobitela ili da bude omogućeno fullscreen za desktop)?
 16. Da li imate još neke posebne zahtjeve koje bi aplikacija morala da realizuje?
 
-
-Odgovori:
+***
+Odgovori na pitanja:
 1. Da. Potrebno je da korisnik ima jedinstven username i lozinku.
 2. Ne, nije potrebno omogućiti prikaz profila svakog korisnika drugim korisnicima. 
 3. Da potrebno je razvrstati usluge/poslove u predefinisane kategorije (odabir tih kategorija se ostavljaju Vama na izbor).
