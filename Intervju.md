@@ -14,3 +14,22 @@
 14. Prilikom postavljanja nove ponude za posao/uslugu šta sve treba da bude navedeno od podataka u jednoj ponudi (npr. naziv posla/usluge, opis, lokacija, broj telefona...)?
 15. Kojeg formata treba da bude aplikacija (veličine mobitela ili da bude omogućeno fullscreen za desktop)?
 16. Da li imate još neke posebne zahtjeve koje bi aplikacija morala da realizuje?
+
+
+Odgovori:
+1. Da. Potrebno je da korisnik ima jedinstven username i lozinku.
+2. Ne, nije potrebno omogućiti prikaz profila svakog korisnika drugim korisnicima. 
+3. Da potrebno je razvrstati usluge/poslove u predefinisane kategorije (odabir tih kategorija se ostavljaju Vama na izbor).
+4. Da. Potrebno je omogućiti korisniku sortiranje svih ponuda po određenoj kategoriji.
+5. Da. Način na koji će se vršiti odabir cijene prepušten je Vama.
+6. Da. Potrebno je korisniku omogućiti sortiranje oglasa po datumu.
+7. Potrebno je na početnoj stranici prikazati sve oglase sortirane po datumu. 
+8. Da. Odabir izgleda prozora prepušten je Vama.
+9. Oglas je moguće editovati i brisati.
+10. Omogućeno je i brisanje profila korisnika, no s njim i svih oglasa postavljenih od strane tog korisnika.
+11. Da.
+12. Korisnik može vidjeti svoj profil i sve podatke koje je unio, uključujući i oglase koje je on kreirao.
+13. E-mail (obavezan), Password (obavezan), Ime (obavezno), prezime (obavezno), kontakt telefon, adresa.
+14. Naziv usluge/posla, kratki opis, lokacija, kontakt telefon, adresa (opcionalno), cijena, kreator ponude. 
+15. Očekuje se desktop aplikacija, nije neophodno da bude fullscreen.
+16. Ostale pojedinosti prepuštene su Vama na izbor.
